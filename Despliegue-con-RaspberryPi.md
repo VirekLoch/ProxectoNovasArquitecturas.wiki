@@ -10,7 +10,7 @@ O igual que nas anteriorees prácticas creamos o dashboard que nos permita contr
 De cara a conexión coa Raspberry debemos lanzar o seu broker MQTT o igual que facemos no clouledt usando o arquivo mosquitto.conf. Isto permite a Raspberry recibir mensaxes MQTT dende o nodo. Isto e dado que se configuramos mosquitto como indica na practica o broker MQTT funciona únicamente de forma loal na Raspberry. Para a configuración da Raspberry como un servidor na neboa o único que temos que facer e que a primeira conexión realicese a IP da raspberry mentres que se temos que realizar unha reconexión por caida o nodo conectarase o Cloudlet. 
 ![image](https://github.com/user-attachments/assets/e2f77b07-2327-4cf8-843d-a6040973316f)  
 ![image](https://github.com/user-attachments/assets/1355e914-9a19-4e68-ac77-98603895e740)  
-Como se pode observar nesta última captura despois da publicacion das duas primeiras mensaxes a Raspberry deixa de funcionar enton intenta conectarse agora si o cloudlet.E a continuación podemos ver como tras a caida o servidor mosquitto do cloudlet comeza a recibir mensaxes.  
+Como se pode observar nesta última captura despois da publicacion das duas primeiras mensaxes a Raspberry deixa de funcionar enton intenta conectarse agora si o cloudlet. E a continuación podemos ver como tras a caida o servidor mosquitto do cloudlet comeza a recibir mensaxes.  
 ![image](https://github.com/user-attachments/assets/713d27f5-0a41-4826-9322-2538d5326926)
   
 
